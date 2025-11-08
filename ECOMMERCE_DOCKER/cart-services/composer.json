@@ -1,0 +1,17 @@
+{
+    "name": "ecommerce/cart-service",
+    "description": "Cart services using Lumen for ecommerce",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "laravel/lumen-framework": "^10.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "CartService\\": "src/"
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
